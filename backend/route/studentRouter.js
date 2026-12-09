@@ -20,8 +20,8 @@ router.get("/:id",getStudentById);
 // //router.post("/",  upload.single("file"),validateSchema,addStudent);
 // router.post("/",authMiddleware,roleMiddleware("admin"),addStudent)
 // router.get("/",authMiddleware,roleMiddleware("admin","student"),getStudents);
-// router.post("/register", registerStudent);
-// router.post("/login",loginStudent);
+ router.post("/register", registerStudent);
+router.post("/login",loginStudent);
 // router.get("/profile",authMiddleware,getProfile);
 // router.put("/:id",authMiddleware,roleMiddleware("admin"),updateStudentById)
 // router.delete("/:id",authMiddleware,roleMiddleware("admin"),deleteStudentById);
