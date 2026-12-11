@@ -1,4 +1,9 @@
+import "dotenv/config";
+import dns from "node:dns";
 import mongoose from "mongoose";
+
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
+
 
 // Connect to MongoDB test database
 export const connectTestDB = async () => {
