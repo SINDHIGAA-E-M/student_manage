@@ -43,7 +43,7 @@ jobs:
      
   
 # 2. Backend tests
-backend-test:
+  backend-test:
   name: Backend Tests
   runs-on: ubuntu-latest
 
