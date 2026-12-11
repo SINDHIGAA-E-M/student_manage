@@ -6,9 +6,9 @@ import {
   closeTestDB
 } from "./setup.js";
 
-beforeAll(async () => {await connectTestDB();});
+beforeAll(async () => {await connectTestDB();},30000);
 beforeEach(async () => {await clearTestDB();});
-afterAll(async () => {await closeTestDB();});
+afterAll(async () => {await closeTestDB();},30000);
 
 describe("Student API Testing", () => {
 //test case 1
